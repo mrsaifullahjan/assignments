@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            justify-content: center;
+            text-align: center;
+            gap: 80px;
+            margin-left: 20%;
+            margin-right: 20%;
+        }
+
+        .door {
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .main-container {
+
+            justify-content: end;
+            align-items: end;
+            gap: 80px;
+            height: 30px;
+            width: 70%;
+            margin-left: 100px;
+            margin-right: 100px;
+
+        }
+
+
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 100px 100px 100px;
+            gap: 10px;
+            grid-template-areas:
+                "header header header"
+                "verticle1 verticle1 Aside"
+                "verticle2 verticle2 Aside"
+                "verticle3 verticle3 Aside"
+                "verticle4 verticle4 Aside"
+                "verticle5 verticle5 Aside"
+                "verticle6 verticle6 Aside"
+                "footer footer footer";
+            width: 90%;
+            height: 90%;
+            text-align: center;
+
+
+
+        }
+
+        .container>div {
+            align-content: center;
+            padding: 20px;
+            font-size: 40px;
+            border-radius: 10px;
+        }
+
+        .header {
+            grid-area: header;
+            background-color: purple;
+        }
+
+        .verticle1 {
+            grid-area: verticle1;
+            background-color: whitesmoke;
+            color: black;
+        }
+
+        .verticle2 {
+            grid-area: verticle2;
+            background-color: whitesmoke;
+            color: black;
+        }
+
+        .verticle3 {
+            grid-area: verticle3;
+            background-color: whitesmoke;
+            color: black;
+        }
+
+        .verticle4 {
+            grid-area: verticle4;
+            background-color: whitesmoke;
+            color: black;
+        }
+
+        .verticle5 {
+            grid-area: verticle5;
+            background-color: whitesmoke;
+            color: black;
+        }
+
+        .verticle6 {
+            grid-area: verticle6;
+            background-color: whitesmoke;
+            color: black;
+        }
+
+        .Aside {
+            grid-area: Aside;
+            background-color: powderblue;
+            color: black;
+            text-align: center;
+
+        }
+
+        .footer {
+            grid-area: footer;
+            background-color: yellow;
+            color: black;
+        }
+
+        .unit-1 {
+            border: 1px solid black;
+        }
+
+        .logo {
+            width: 80px;
+            height: 90px;
+            border-radius: 50%;
+            overflow: hidden;
+        }
+
+        .heading {}
+
+        .heading2 {}
+
+        .navlink-div {
+            text-decoration: none;
+            background-color: silver;
+            /* padding-left: 100px; */
+        }
+
+        .navlink-div li {
+            border: 1px solid red;
+            box-shadow: green;
+            width: 80px;
+            height: 20px;
+            background-color: white;
+
+
+
+        }
+
+        .main-div {
+            /* display: flex; */
+            justify-content: center;
+            align-items: center;
+            justify-content: space-between;
+            padding: 50px;
+            margin: 50px;
+            padding-bottom: 50px;
+            gap: 30px;
+        }
+
+        .last {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            justify-content: space-between;
+            border-top: 2px solid burlywood;
+        }
+
+        .abc {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 2px silver;
+        }
+
+        .signup {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            justify-content: space-between;
+            color: white;
+            background-color: blue;
+            padding: 30px;
+        }
+
+        .awesome {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 50px;
+            color: white;
+            margin: 50px;
+
+        }
+
+        .cont {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            justify-content: space-between;
+            margin: 50px;
+            margin-top: 50px;
+        }
+
+        .thrid-div {
+            padding: 50px;
+            color: white;
+            background-color: silver;
+            margin: 50px;
+
+        }
+
+        .sab-container {
+            color: white;
+            background-color: black;
+        }
+
+        .table-div {
+            justify-content: center;
+            text-align: center;
+            align-items: center;
+        }
+
+        .table-div2 {
+            justify-content: center;
+            text-align: center;
+            align-items: center;
+
+        }
+
+        .table-div2 tr:hover {
+            color: black;
+            background-color: pink;
+            cursor: pointer;
+        }
+
+        .A {
+            background: orangered;
+            padding: 10PX;
+            border: 2PX solid black;
+            margin-left: 70px;
+            margin-right: 70px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="door">
+        <div class="img"><img src="iba.jpg" alt="no pic" width="100" height="120"></div>
+    </div>
+
+    <div class="haed" style="color: white; background-color: blue;">CSS-325: Web Engineering</div>
+    <div class="hdg" style="color: black; background-color: aqua;">Semester VI (Section)(A, B)(spring 2022)</div>
+    <div class="hdg2" style="color: black; background-color: aqua;">Course Insructor(S): Riaz Ali Soomro</div>
+    <br><br><br>
+
+
+
+    <div class="unit-1" style="color: black; background-color: skyblue;">Lab 01: Introduction To CSS</div>
+    <p style="text-align: left;">Objective(s):</p>
+    <div class="detail" style="border: 1px solid black; background-color: rgba(135, 235, 200, 0.845);;">
+        1. To Creat HTML pages with CSS <br>
+        2. To implement different levels of stylisheet
+    </div>
+    <p style="text-align: left;">Lab Task(S):</p>
+    <hr style="width: 100%; height: 2px; background-color: brown; ">
+    <p style="color: brown; text-align: left;">Exercise</p>
+    <hr style="border: 1px dotted black;">
+    <p>1. Creat the following payment from using HTML and CSS.
+    <p style="font-size: bold;">NOTE: This is just is a sample. each studebt should apply diffrent/unique styles</p>
+    </p>
+    <p style="font-size: bold; text-align: left;"><b>PAYMENT FORM</b></p>
+    <div form-div>
+        <form action="" style="color: black; background-color: darkred;">
+            <p>step1: Your details</p>
+
+            <div class="A">
+                <label for="text">Name</label>
+                <input type="name" placeholder="First name Last name"><br><br>
+            </div>
+
+
+            <div class="A">
+                <label for="Email">Email</label>
+                <input type="Email" placeholder="example@domain.com"><br><br>
+            </div>
+
+            <div class="A">
+                <label for="phone">phone</label>
+                <input type="phone" placeholder="Eg. +923450000000"><br><br>
+            </div>
+
+            <p>step 2:Delivery Address</p>
+
+            <div class="A">
+                <label for="Address">Address</label>
+                <textarea name="address" id="Address"></textarea><br><br>
+            </div>
+
+
+            <div class="A">
+                <label for="Post code">Post Code</label>
+                <input type="text"><br><br>
+            </div>
+
+            <div class="A">
+                <label for="country">Country</label>
+                <input type="text"><br><br>
+            </div>
+
+            <p>step3: card details</p>
+
+            <div class="A">
+                <label for="radio">Card Type</label>
+                <input type="radio">
+                <label for="radio">VISA</label>
+                <input type="radio">
+                <label for="radio">Debit</label>
+                <input type="radio">
+                <label for="radio">Mastercard</label><br><br>
+            </div>
+
+            <div class="A">
+                <label for="text">card Number</label>
+                <input type="text"><br><br>
+            </div>
+
+            <div class="A">
+                <label for="text">Security Code</label>
+                <input type="text"><br><br>
+            </div>
+
+            <div class="A">
+                <label for="text">Name on card</label>
+                <input type="text" placeholder="Exact name as an the card"><br><br>
+            </div>
+
+            <button class="btn"
+                style="border: 1PX solid blue; border-radius: 5px; background-color: blue; color: white;">BUY
+                IT!</button>
+        </form>
+    </div><br><br>
+
+    <footer style="border: 1px solid black; color: white; background-color: skyblue;">Departmaent of compuuter science
+    </footer>
+
+    <div style="gap: 50px; color: skyblue;">
+        <p>CSS-325 Web Engineering lab01: introduction to css</p>
+    </div>
+    <p>2. Design given below layout of a page using HTML5 elements and apply required CSS.</p>
+    <div class="container">
+        <div class="header">Header</div>
+        <div class="verticle1">verticle1</div>
+        <div class="Aside">Aside</div>
+        <div class="verticle2">verticle2</div>
+        <div class="Aside">Aside</div>
+        <div class="verticle3">verticle3</div>
+        <div class="Aside">Aside</div>
+        <div class="verticle4">verticle4</div>
+        <div class="Aside">Aside</div>
+        <div class="verticle5">verticle5</div>
+        <div class="Aside">Aside</div>
+        <div class="verticle6">verticle6</div>
+        <div class="footer">footer</div>
+    </div>
+    <P>3. CREAT BELOW GIVEN PAGE USING HTML & CSS.</P>
+
+    <div class="navlink-div" style="text-align: left; border: px solid black;">
+        <h2 style="text-align: center;">My first page style with CSS</h2>
+        <p style="text-align: center;">Welcome to my page!</p>
+        <div class="navbar">
+            <ul>
+                <li><a href="home page.html">Home Page</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contact us.html">Contact Us</a></li>
+                <li><a href="other.html">Other</a></li>
+            </ul>
+        </div>
+        <p style="text-align: center;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro aliquid quisquam
+            error expedita impedit nemo necessitatibus quas saepe, nobis adipisci eveniet earum nam? Quod, ullam a!
+            Dicta fuga tempora laudantium.
+            Corruption.</p>
+        <p style="text-align: center;">psum dolor sit amet consectetur adipisicing elit. Porro aliquid quisquam error
+            expedita impedit nemo necessitatibus quas saepe, nobis adipisci eveniet earum nam? Quod, ullam a! Dicta fuga
+            tempora laudantium.
+            Corruption.</p>
+    </div>
+
+    <footer style="border: 1px solid black; color: white; background-color: skyblue; justify-content: space-between;">
+        Departmaent of compuuter science
+    </footer>
+    <p>CSS-325 Web Engineering lab01: introduction to css</p>
+
+
+
+    <div class="main-div" style="color: black; border-color: skyblue; border: 10px solid blue;">
+        <div class="abc">
+            <P>Awesome Quiz Apllication</P><img src="time.jpg" alt="">
+        </div>
+        <!-- <div class="time" style="color: white; background-color: blue;">Time Left</div>
+        <div class="num" style="color: white; background-color: black;">08</div> -->
+
+
+
+        <h1>1. What does HTML standard for?</h1>
+        <div class="a" style="color: black;background-color: aqua; border: 3px solid aqua;">Hyper text processor
+        </div><br>
+        <div class="b"
+            style="color: black;background-color: rgba(52, 208, 28, 0.521); border: 2px solid rgba(52, 208, 28, 0.521);">
+            Hyper text markup language
+        </div><br>
+        <div class="c"
+            style="color: black; background-color: rgba(255, 0, 0, 0.297);border: 1px solid rgba(255, 0, 0, 0.297);">
+            Hyper text multiple language</div><br>
+
+        <div class="d" style="color: black;background-color: aqua; border: 1px solid aqua;">Hyper tool multi
+            language
+        </div><br>
+
+
+        <div class="last">
+            <p>1 of 5 Questions</p>
+            <button class="btn"
+                style="color: white;background-color: blue;border-radius: 5px; border: 1px solid blue;">Next
+                Que</button>
+        </div>
+    </div>
+
+
+    <div class="signup">
+        <div class="peragraph">
+            <h3>Call to action it's time!</h3>
+            <p>sign up for our product by clicking that button right over there!</p>
+        </div>
+
+        <div class="btn"><button
+                style="color: white; background-color: blue; border-radius: 5px; border: 1px solid white;">Sign
+                up</button></div>
+    </div>
+
+    <div class="sab-container">
+        <div class="awesome">
+            <div class="LOGO">Header logo</div>
+            <div class="navbar">header link one</div>
+            <div class="navbar">header link two</div>
+            <div class="navbar">header link three</div>
+        </div>
+
+        <div class="cont">
+            <div class="second-div">
+                <h2>This Website is awesome</h2>
+                <p>This website has some subtext that goes here under the main <br> title. it's a smaller font and the
+                    color
+                    is
+                    lower constract</p>
+                <button class="btn"
+                    style="color: white; background-color: blue; border-radius: 5px; border: 1px solid blue;">Sign
+                    up</button>
+            </div>
+
+            <div class="thrid-div">This is a placeholder for an image</div>
+        </div>
+    </div>
+
+    <footer style="border: 1px solid black; color: white; background-color: skyblue; justify-content: space-between;">
+        Departmaent of compuuter science</footer>
+    <p>CSS-325 Web Engineering lab01: introduction to css</p>
+
+
+    <div class="table-div">
+        <table border="1">
+
+            <tr class="main" style="color: white;background-color: black;">
+                <th>col 1 heading</th>
+                <th>col 2 heading</th>
+                <th>col 3 heading</th>
+                <th>col 4 heading</th>
+            </tr>
+
+            <tr class="secod" style="background-color: silver;">
+                <td>Row 2 col 1</td>
+                <td>Row 2 col 2</td>
+                <td>Row 2 col 3</td>
+                <td>Row 2 col 4</td>
+            </tr>
+            <tr class="trd">
+                <td>Row 3 col 1</td>
+                <td>Row 3 col 2</td>
+                <td>Row 3 col 3</td>
+                <td>Row 3 col 4</td>
+            </tr>
+            <tr class="forth" style="background-color: silver;">
+                <td>Row 4 col 1</td>
+                <td>Row 4 col 2</td>
+                <td>Row 4 col 3</td>
+                <td>Row 4 col 4</td>
+            </tr>
+
+            <tr class="fifth">
+                <td>Row 5 col 1</td>
+                <td>Row 5 col 2</td>
+                <td>Row 5 col 3</td>
+                <td>Row 5 col 4</td>
+            </tr>
+        </table>
+    </div>
+    <br><br><br><br>
+
+
+    <div class="table-div2">
+        <table border="1">
+
+            <tr class="main1" style="color: white;background-color: black;">
+                <th>col 1 heading</th>
+                <th>col 2 heading</th>
+                <th>col 3 heading</th>
+                <th>col 4 heading</th>
+            </tr>
+
+            <tr class="secod2">
+                <td>Row 2 col 1</td>
+                <td>Row 2 col 2</td>
+                <td>Row 2 col 3</td>
+                <td>Row 2 col 4</td>
+            </tr>
+            <tr class="trd3">
+                <td>Row 3 col 1</td>
+                <td>Row 3 col 2</td>
+                <td>Row 3 col 3</td>
+                <td>Row 3 col 4</td>
+            </tr>
+            <tr class="forth4" style="background-color: silver;">
+                <td>Row 4 col 1</td>
+                <td>Row 4 col 2</td>
+                <td>Row 4 col 3</td>
+                <td>Row 4 col 4</td>
+            </tr>
+
+            <tr class="fifth5">
+                <td>Row 5 col 1</td>
+                <td>Row 5 col 2</td>
+                <td>Row 5 col 3</td>
+                <td>Row 5 col 4</td>
+            </tr>
+        </table>
+    </div>
+    <br><br><br><br>
+    <footer style="border: 1px solid black; color: white; background-color: skyblue; justify-content: space-between;">
+        Departmaent of compuuter science</footer>
+    <p>CSS-325 Web Engineering lab01: introduction to css</p>
+</body>
+
+
+</html>

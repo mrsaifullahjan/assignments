@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transition-Animation</title>
+    <style>
+        body {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            text-align: center;
+            justify-content: center;
+            background-color: darkgoldenrod;
+        }
+.main-container {
+    border-radius: 10%;
+border: 2px solid black;
+margin-left: 190px;
+margin-right: 190px;
+padding-top: 20px;
+background-color: pink;
+padding-left: 250px;
+padding-right: 250px;
+}
+.image-container img{
+    border: 2px solid skyblue;
+    border-radius: 50%;
+    object-fit: cover;
+}
+h2 {
+    font-size: 1em;
+    color: aqua;
+    transition: linear 2s;
+}
+.btn {
+    color: black;
+    background-color: aqua;
+    border-radius: 20%; 
+    outline: none;
+    border: 2px solid black;
+    padding-left:10px;
+    padding-right:10px;
+}
+.btn:hover {
+    color: white;
+    background-color: blue;
+    cursor: pointer;
+}
+.image-container:hover{
+    transform: rotate(360deg);
+    transition: 2s;
+    
+}
+.btn:hover .stars {
+    transform: linear(-1.5);
+    transition: 2s;
+}
+h2:hover {
+    transform: rotate(360deg);
+    transition: 1s;
+}
+
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="image-container"><img src="picture.jpg" alt="picture" width="60" height="70"></div>
+    <h1>Saifullah</h1>
+    <h3><i>Full Stack Developer</i></h3>
+
+    <h2 style="text-align: left;">Frontend</h2>
+    <h2 style="text-align: right;">Database</h2>
+    <h2 style="text-align: center;">Backend</h2>
+    
+    <button class="btn">Hire Me</button>
+    
+    </div>
+</body>
+</html>

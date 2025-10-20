@@ -1,0 +1,44 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    justify-content: end;
+    justify-content: space-between;
+    background-color: black;
+    align-items: center;
+
+}
+
+.imran {
+    border-radius: 10px solid;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    color: white;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: #ffffff;
+    padding: 20px;
+    color: blue;
+
+}
+
+.history {
+    text-align: justify;
+    margin: 40px;
+}
+
+.footer {
+    text-align: center;
+    background-color: black;
+    color: #ffffff;
+}

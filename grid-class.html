@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: silver;
+            color: white;
+            height: 100vh;
+
+
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 100px 100px 100px;
+            gap: 10px;
+            grid-template-areas:
+                "header header header"
+                "verticle1 verticle1 Aside"
+                "verticle2 verticle2 Aside"
+                "verticle3 verticle3 Aside"
+                "verticle4 verticle4 Aside"
+                "verticle5 verticle5 Aside"
+                "verticle6 verticle6 Aside"
+                "footer footer footer";
+            width: 90%;
+            height: 90%;
+            text-align: center;
+
+
+
+        }
+
+        .container>div {
+            align-content: center;
+            padding: 20px;
+            font-size: 40px;
+            border-radius: 10px;
+        }
+
+        .header {
+            grid-area: header;
+            background-color: purple;
+        }
+
+        .verticle1 {
+            grid-area: verticle1;
+            background-color: whitesmoke;
+            color: black;
+        }
+
+        .verticle2 {
+            grid-area: verticle2;
+            background-color: whitesmoke;
+            color: black;
+        }
+
+        .verticle3 {
+            grid-area: verticle3;
+            background-color: whitesmoke;
+            color: black;
+        }
+
+        .verticle4 {
+            grid-area: verticle4;
+            background-color: whitesmoke;
+            color: black;
+        }
+
+        .verticle5 {
+            grid-area: verticle5;
+            background-color: whitesmoke;
+            color: black;
+        }
+
+        .verticle6 {
+            grid-area: verticle6;
+            background-color: whitesmoke;
+            color: black;
+        }
+
+        .Aside {
+            grid-area: Aside;
+            background-color: powderblue;
+            color: black;
+            text-align: center;
+
+        }
+
+        .footer {
+            grid-area: footer;
+            background-color: yellow;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">Header</div>
+        <div class="verticle1">verticle1</div>
+        <div class="Aside">Aside</div>
+        <div class="verticle2">verticle2</div>
+        <div class="Aside">Aside</div>
+        <div class="verticle3">verticle3</div>
+        <div class="Aside">Aside</div>
+        <div class="verticle4">verticle4</div>
+        <div class="Aside">Aside</div>
+        <div class="verticle5">verticle5</div>
+        <div class="Aside">Aside</div>
+        <div class="verticle6">verticle6</div>
+        <div class="footer">footer</div>
+
+
+    </div>
+</body>
+
+</html>
